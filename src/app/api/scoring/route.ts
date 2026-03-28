@@ -1,10 +1,9 @@
 import { NextResponse } from "next/server";
-import { getDb } from "@/lib/db";
+import { query, execute } from "@/lib/db";
 import { computeMomentumScore, classifyLifecycle } from "@/lib/scoring";
 
 export async function POST() {
-  const db = getDb();
-  const artists = db.prepare("SELECT * FROM artists").all() as any[];
+  const artists = await query("SELECT * FROM artists") as any[];
 
   const metrics = artists.map(a => ({
     spotify_monthly_listeners: a.spotify_monthly_listeners || 0,
@@ -16,15 +15,6 @@ export async function POST() {
     bandsintown_event_count_90d: a.bandsintown_event_count_90d || 0,
   }));
 
-  const updateStmt = db.prepare(`UPDATE artists SET
-    streaming_momentum_score = ?, social_growth_score = ?, live_activity_score = ?,
-    overall_rising_score = ?, booking_readiness_score = ?, lifecycle_stage = ?
-    WHERE id = ?`);
-
-  const scoreStmt = db.prepare(`INSERT OR REPLACE INTO artist_scores_daily
-    (artist_id, date, momentum_score, booking_readiness_score, trend_label, confidence_score, components_json, drivers_json)
-    VALUES (?, date('now'), ?, ?, ?, ?, ?, ?)`);
-
   const results: any[] = [];
 
   for (let i = 0; i < artists.length; i++) {
@@ -35,13 +25,18 @@ export async function POST() {
       metrics[i].songkick_event_count_90d + metrics[i].bandsintown_event_count_90d
     );
 
-    updateStmt.run(
+    await execute(`UPDATE artists SET
+      streaming_momentum_score = ?, social_growth_score = ?, live_activity_score = ?,
+      overall_rising_score = ?, booking_readiness_score = ?, lifecycle_stage = ?
+      WHERE id = ?`,
       score.components.streaming, score.components.social_velocity,
       score.components.live_intent, score.momentum_score,
       score.booking_readiness_score, lifecycle, artists[i].id
     );
 
-    scoreStmt.run(
+    await execute(`INSERT OR REPLACE INTO artist_scores_daily
+      (artist_id, date, momentum_score, booking_readiness_score, trend_label, confidence_score, components_json, drivers_json)
+      VALUES (?, date('now'), ?, ?, ?, ?, ?, ?)`,
       artists[i].id, score.momentum_score, score.booking_readiness_score,
       score.trend_label, score.confidence,
       JSON.stringify(score.components), JSON.stringify(score.drivers)

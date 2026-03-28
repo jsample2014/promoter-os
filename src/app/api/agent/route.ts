@@ -1,32 +1,31 @@
 import { NextRequest, NextResponse } from "next/server";
-import { getDb } from "@/lib/db";
+import { query } from "@/lib/db";
 import { computeFinancialScenarios } from "@/lib/scoring";
 
 // Booking Agent: generates two financial plans (aggressive + conservative)
 // Uses only stored data — no hallucinated numbers
 export async function POST(req: NextRequest) {
-  const db = getDb();
   const body = await req.json();
   const { genre, city, budget, capacity_min, capacity_max, event_type } = body;
 
   // 1. Find matching artists from DB
-  let artistQuery = "SELECT * FROM artists WHERE 1=1";
+  let artistSql = "SELECT * FROM artists WHERE 1=1";
   const artistParams: any[] = [];
-  if (genre) { artistQuery += " AND genre LIKE ?"; artistParams.push(`%${genre}%`); }
-  artistQuery += " ORDER BY overall_rising_score DESC LIMIT 20";
-  const matchedArtists = db.prepare(artistQuery).all(...artistParams) as any[];
+  if (genre) { artistSql += " AND genre LIKE ?"; artistParams.push(`%${genre}%`); }
+  artistSql += " ORDER BY overall_rising_score DESC LIMIT 20";
+  const matchedArtists = await query(artistSql, ...artistParams) as any[];
 
   // 2. Find matching venues from DB
-  let venueQuery = "SELECT * FROM venues WHERE 1=1";
+  let venueSql = "SELECT * FROM venues WHERE 1=1";
   const venueParams: any[] = [];
-  if (city) { venueQuery += " AND (city LIKE ? OR market LIKE ?)"; venueParams.push(`%${city}%`, `%${city}%`); }
-  if (capacity_min) { venueQuery += " AND capacity >= ?"; venueParams.push(capacity_min); }
-  if (capacity_max) { venueQuery += " AND capacity <= ?"; venueParams.push(capacity_max); }
-  venueQuery += " ORDER BY capacity ASC";
-  const matchedVenues = db.prepare(venueQuery).all(...venueParams) as any[];
+  if (city) { venueSql += " AND (city LIKE ? OR market LIKE ?)"; venueParams.push(`%${city}%`, `%${city}%`); }
+  if (capacity_min) { venueSql += " AND capacity >= ?"; venueParams.push(capacity_min); }
+  if (capacity_max) { venueSql += " AND capacity <= ?"; venueParams.push(capacity_max); }
+  venueSql += " ORDER BY capacity ASC";
+  const matchedVenues = await query(venueSql, ...venueParams) as any[];
 
   // 3. Get historical comps
-  const comps = db.prepare(`SELECT * FROM event_memory WHERE city LIKE ? OR event_name LIKE ? ORDER BY event_date DESC LIMIT 10`).all(
+  const comps = await query(`SELECT * FROM event_memory WHERE city LIKE ? OR event_name LIKE ? ORDER BY event_date DESC LIMIT 10`,
     `%${city || ""}%`, `%${genre || ""}%`
   ) as any[];
 
