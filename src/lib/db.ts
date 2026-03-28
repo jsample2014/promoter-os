@@ -1,15 +1,22 @@
-import { createClient } from "@libsql/client";
+import { createClient, type Client } from "@libsql/client";
 
-const client = createClient({
-  url: process.env.TURSO_DATABASE_URL || "file:promoter-os.db",
-  authToken: process.env.TURSO_AUTH_TOKEN,
-});
+let _client: Client | null = null;
+function getClient() {
+  if (!_client) {
+    _client = createClient({
+      url: process.env.TURSO_DATABASE_URL || "file:promoter-os.db",
+      authToken: process.env.TURSO_AUTH_TOKEN,
+    });
+  }
+  return _client;
+}
 
 // Initialize schema on first use
 let _initialized = false;
 async function ensureSchema() {
   if (_initialized) return;
   _initialized = true;
+  const client = getClient();
   await client.executeMultiple(`
     CREATE TABLE IF NOT EXISTS artists (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -131,14 +138,14 @@ async function ensureSchema() {
 // Helper: query rows
 export async function query(sql: string, ...args: any[]) {
   await ensureSchema();
-  const result = await client.execute({ sql, args });
+  const result = await getClient().execute({ sql, args });
   return result.rows;
 }
 
 // Helper: execute (insert/update/delete) - returns lastInsertRowid
 export async function execute(sql: string, ...args: any[]) {
   await ensureSchema();
-  const result = await client.execute({ sql, args });
+  const result = await getClient().execute({ sql, args });
   return { lastInsertRowid: Number(result.lastInsertRowid), changes: result.rowsAffected };
 }
 
