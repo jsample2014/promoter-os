@@ -1,0 +1,712 @@
+[
+  {
+    "venue_name": "Hammerstein Ballroom",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 2500,
+    "venue_type": "ballroom",
+    "website": "https://www.mcstudios.com/hammerstein-ballroom",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Webster Hall - Grand Ballroom",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 1500,
+    "venue_type": "ballroom",
+    "website": "https://www.websterhall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Apollo Theater",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 1506,
+    "venue_type": "theatre",
+    "website": "https://www.apollotheater.org",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Brooklyn Steel",
+    "city": "Brooklyn",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 1800,
+    "venue_type": "club",
+    "website": "https://www.bowerypresents.com/shows/brooklyn-steel",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Irving Plaza",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://www.irvingplaza.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Warsaw",
+    "city": "Brooklyn",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 1000,
+    "venue_type": "ballroom",
+    "website": "https://www.warsawconcerts.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Sony Hall",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://sonyhall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Elsewhere - The Hall",
+    "city": "Brooklyn",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 750,
+    "venue_type": "club",
+    "website": "https://www.elsewhere.club",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Le Poisson Rouge",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 700,
+    "venue_type": "club",
+    "website": "https://lpr.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Music Hall of Williamsburg",
+    "city": "Brooklyn",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 650,
+    "venue_type": "club",
+    "website": "https://www.musichallofwilliamsburg.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Gramercy Theatre",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 650,
+    "venue_type": "theatre",
+    "website": "https://www.gramercylive.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Brooklyn Bowl",
+    "city": "Brooklyn",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 600,
+    "venue_type": "club",
+    "website": "https://www.brooklynbowl.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Bowery Ballroom",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 575,
+    "venue_type": "ballroom",
+    "website": "https://www.bowerypresents.com/shows/bowery-ballroom",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "SOB's",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 450,
+    "venue_type": "club",
+    "website": "https://sobs.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Bell House",
+    "city": "Brooklyn",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://www.thebellhouseny.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Chelsea Music Hall",
+    "city": "New York",
+    "state": "NY",
+    "market": "NYC",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://www.chelseamusichall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Fillmore Philadelphia",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 2500,
+    "venue_type": "club",
+    "website": "https://www.thefillmorephilly.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Franklin Music Hall",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 2500,
+    "venue_type": "club",
+    "website": "https://www.franklinmusichall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Union Transfer",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://www.utphilly.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Trocadero Theatre",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 1200,
+    "venue_type": "theatre",
+    "website": "https://www.thetroc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Theatre of Living Arts (TLA)",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 1000,
+    "venue_type": "theatre",
+    "website": "https://www.lfrents.com/venue/tla",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Brooklyn Bowl Philadelphia",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.brooklynbowl.com/philadelphia",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Underground Arts",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 650,
+    "venue_type": "club",
+    "website": "https://undergroundarts.org",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "World Cafe Live",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 600,
+    "venue_type": "club",
+    "website": "https://worldcafelive.org",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Ardmore Music Hall",
+    "city": "Ardmore",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 600,
+    "venue_type": "club",
+    "website": "https://ardmoremusichall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Foundry at The Fillmore",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 450,
+    "venue_type": "club",
+    "website": "https://www.thefillmorephilly.com/shows/rooms/the-foundry",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Johnny Brenda's",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://www.johnnybrendas.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Kung Fu Necktie",
+    "city": "Philadelphia",
+    "state": "PA",
+    "market": "Philadelphia",
+    "capacity": 200,
+    "venue_type": "club",
+    "website": "https://www.kungfunecktie.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Fillmore Silver Spring",
+    "city": "Silver Spring",
+    "state": "MD",
+    "market": "Washington DC",
+    "capacity": 2000,
+    "venue_type": "club",
+    "website": "https://www.fillmoresilverspring.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Anthem",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 2500,
+    "venue_type": "theatre",
+    "website": "https://theanthemdc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "9:30 Club",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://www.930.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Howard Theatre",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 1000,
+    "venue_type": "theatre",
+    "website": "https://www.thehowardtheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Black Cat",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 750,
+    "venue_type": "club",
+    "website": "https://www.blackcatdc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Hamilton Live",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 600,
+    "venue_type": "club",
+    "website": "https://live.thehamiltondc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Union Stage",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 450,
+    "venue_type": "club",
+    "website": "https://www.unionstagepresents.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Atlantis",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 450,
+    "venue_type": "club",
+    "website": "https://www.theatlantisdc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Pearl Street Warehouse",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://www.pearlstreetwarehouse.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "DC9 Nightclub",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://dc9.club",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Songbyrd Music House",
+    "city": "Washington",
+    "state": "DC",
+    "market": "Washington DC",
+    "capacity": 220,
+    "venue_type": "club",
+    "website": "https://songbyrddc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "House of Blues Boston",
+    "city": "Boston",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 2425,
+    "venue_type": "club",
+    "website": "https://boston.houseofblues.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Big Night Live",
+    "city": "Boston",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 1400,
+    "venue_type": "club",
+    "website": "https://bignightlive.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Berklee Performance Center",
+    "city": "Boston",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 1215,
+    "venue_type": "theatre",
+    "website": "https://www.berklee.edu/BPC",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Royale",
+    "city": "Boston",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://royaleboston.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Wilbur Theatre",
+    "city": "Boston",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 1200,
+    "venue_type": "theatre",
+    "website": "https://thewilbur.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Paradise Rock Club",
+    "city": "Boston",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 933,
+    "venue_type": "club",
+    "website": "https://crossroadspresents.com/pages/paradise-rock-club",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Middle East Downstairs",
+    "city": "Cambridge",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 575,
+    "venue_type": "club",
+    "website": "https://www.mideastoffers.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Sinclair",
+    "city": "Cambridge",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 525,
+    "venue_type": "club",
+    "website": "https://www.sinclaircambridge.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Brighton Music Hall",
+    "city": "Boston",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 476,
+    "venue_type": "club",
+    "website": "https://crossroadspresents.com/pages/brighton-music-hall",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Sonia",
+    "city": "Cambridge",
+    "state": "MA",
+    "market": "Boston",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "https://www.mideastoffers.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Rams Head Live",
+    "city": "Baltimore",
+    "state": "MD",
+    "market": "Baltimore",
+    "capacity": 1500,
+    "venue_type": "club",
+    "website": "https://www.ramsheadlive.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Baltimore Soundstage",
+    "city": "Baltimore",
+    "state": "MD",
+    "market": "Baltimore",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.baltimoresoundstage.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Ottobar",
+    "city": "Baltimore",
+    "state": "MD",
+    "market": "Baltimore",
+    "capacity": 450,
+    "venue_type": "club",
+    "website": "https://theottobar.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Hippodrome Theatre",
+    "city": "Baltimore",
+    "state": "MD",
+    "market": "Baltimore",
+    "capacity": 2300,
+    "venue_type": "theatre",
+    "website": "https://www.france-merrickpac.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Stage AE",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "market": "Pittsburgh",
+    "capacity": 2400,
+    "venue_type": "club",
+    "website": "https://promowestlive.com/our-venues/stage-ae",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Roxian Theatre",
+    "city": "McKees Rocks",
+    "state": "PA",
+    "market": "Pittsburgh",
+    "capacity": 1470,
+    "venue_type": "theatre",
+    "website": "https://www.roxiantheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Carnegie Music Hall of Homestead",
+    "city": "Munhall",
+    "state": "PA",
+    "market": "Pittsburgh",
+    "capacity": 1000,
+    "venue_type": "theatre",
+    "website": "https://librarymusichall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Mr. Smalls Theatre",
+    "city": "Millvale",
+    "state": "PA",
+    "market": "Pittsburgh",
+    "capacity": 800,
+    "venue_type": "theatre",
+    "website": "https://mrsmalls.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Spirit",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "market": "Pittsburgh",
+    "capacity": 650,
+    "venue_type": "club",
+    "website": "https://www.spiritpgh.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Rex Theater",
+    "city": "Pittsburgh",
+    "state": "PA",
+    "market": "Pittsburgh",
+    "capacity": 587,
+    "venue_type": "theatre",
+    "website": "https://www.rextheater.net",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Wellmont Theater",
+    "city": "Montclair",
+    "state": "NJ",
+    "market": "Newark",
+    "capacity": 2500,
+    "venue_type": "theatre",
+    "website": "https://wellmonttheater.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "White Eagle Hall",
+    "city": "Jersey City",
+    "state": "NJ",
+    "market": "Newark",
+    "capacity": 800,
+    "venue_type": "theatre",
+    "website": "https://whiteeaglehalljc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "NJPAC - Victoria Theatre",
+    "city": "Newark",
+    "state": "NJ",
+    "market": "Newark",
+    "capacity": 514,
+    "venue_type": "theatre",
+    "website": "https://www.njpac.org",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "NJPAC - Chase Room",
+    "city": "Newark",
+    "state": "NJ",
+    "market": "Newark",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "https://www.njpac.org",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Webster",
+    "city": "Hartford",
+    "state": "CT",
+    "market": "Hartford",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://thewebsterct.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Webster Underground",
+    "city": "Hartford",
+    "state": "CT",
+    "market": "Hartford",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "https://thewebsterct.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Infinity Music Hall Hartford",
+    "city": "Hartford",
+    "state": "CT",
+    "market": "Hartford",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "https://www.infinityhall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Strand Ballroom & Theatre",
+    "city": "Providence",
+    "state": "RI",
+    "market": "Providence",
+    "capacity": 1980,
+    "venue_type": "ballroom",
+    "website": "https://www.thestrandri.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Columbus Theatre",
+    "city": "Providence",
+    "state": "RI",
+    "market": "Providence",
+    "capacity": 800,
+    "venue_type": "theatre",
+    "website": "https://www.columbustheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Fete Music Hall",
+    "city": "Providence",
+    "state": "RI",
+    "market": "Providence",
+    "capacity": 730,
+    "venue_type": "ballroom",
+    "website": "https://www.fetemusic.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Alchemy",
+    "city": "Providence",
+    "state": "RI",
+    "market": "Providence",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://alchemyri.net",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "AS220",
+    "city": "Providence",
+    "state": "RI",
+    "market": "Providence",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://as220.org",
+    "genre_fit": "hip-hop"
+  }
+]

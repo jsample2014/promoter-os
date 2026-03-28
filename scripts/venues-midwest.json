@@ -1,0 +1,752 @@
+[
+  {
+    "venue_name": "The Riviera Theatre",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 2500,
+    "venue_type": "theatre",
+    "website": "https://www.rivieratheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "House of Blues Chicago",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 1800,
+    "venue_type": "club",
+    "website": "https://www.houseofblues.com/chicago",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Concord Music Hall",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 1490,
+    "venue_type": "club",
+    "website": "https://concordmusichall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Radius Chicago (Cermak Hall)",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 1350,
+    "venue_type": "club",
+    "website": "https://www.radius-chicago.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Thalia Hall",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 1200,
+    "venue_type": "theatre",
+    "website": "https://www.thaliahallchicago.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Metro Chicago",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 1100,
+    "venue_type": "club",
+    "website": "https://metrochicago.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Park West",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 900,
+    "venue_type": "theatre",
+    "website": "https://www.parkwestchicago.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Bottom Lounge",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 700,
+    "venue_type": "club",
+    "website": "https://www.bottomlounge.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Lincoln Hall",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 507,
+    "venue_type": "club",
+    "website": "https://www.lh-st.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Subterranean",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://www.subt.net",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Avondale Music Hall",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "https://www.avondalemusichall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Reggie's Rock Club",
+    "city": "Chicago",
+    "state": "IL",
+    "market": "Chicago",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://www.reggieslive.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Saint Andrew's Hall",
+    "city": "Detroit",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.saintandrewsdetroit.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Majestic Theatre",
+    "city": "Detroit",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 1100,
+    "venue_type": "theatre",
+    "website": "https://www.majesticdetroit.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Royal Oak Music Theatre",
+    "city": "Royal Oak",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 1700,
+    "venue_type": "theatre",
+    "website": "https://www.royaloakmusictheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Magic Stick",
+    "city": "Detroit",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 700,
+    "venue_type": "club",
+    "website": "https://www.majesticdetroit.com/about/the-magic-stick/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Bleu Detroit",
+    "city": "Detroit",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 750,
+    "venue_type": "club",
+    "website": "https://www.bleudetroit.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "El Club",
+    "city": "Detroit",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://elclubdetroit.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Shelter",
+    "city": "Detroit",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://www.saintandrewsdetroit.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Marble Bar",
+    "city": "Detroit",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://themarblebar.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Deluxx Fluxx",
+    "city": "Detroit",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 240,
+    "venue_type": "club",
+    "website": "https://www.deluxxfluxx.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "TV Lounge",
+    "city": "Detroit",
+    "state": "MI",
+    "market": "Detroit",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://www.tvloungedetroit.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "First Avenue",
+    "city": "Minneapolis",
+    "state": "MN",
+    "market": "Minneapolis",
+    "capacity": 1550,
+    "venue_type": "club",
+    "website": "https://first-avenue.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Fillmore Minneapolis",
+    "city": "Minneapolis",
+    "state": "MN",
+    "market": "Minneapolis",
+    "capacity": 1500,
+    "venue_type": "theatre",
+    "website": "https://www.fillmoreminneapolis.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Varsity Theater",
+    "city": "Minneapolis",
+    "state": "MN",
+    "market": "Minneapolis",
+    "capacity": 950,
+    "venue_type": "theatre",
+    "website": "https://first-avenue.com/venue/varsity-theater/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Cabooze",
+    "city": "Minneapolis",
+    "state": "MN",
+    "market": "Minneapolis",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.cabooze.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Skyway Theatre",
+    "city": "Minneapolis",
+    "state": "MN",
+    "market": "Minneapolis",
+    "capacity": 2500,
+    "venue_type": "theatre",
+    "website": "https://skywaytheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Skyway Theatre - Studio B",
+    "city": "Minneapolis",
+    "state": "MN",
+    "market": "Minneapolis",
+    "capacity": 800,
+    "venue_type": "club",
+    "website": "https://skywaytheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Fine Line",
+    "city": "Minneapolis",
+    "state": "MN",
+    "market": "Minneapolis",
+    "capacity": 650,
+    "venue_type": "club",
+    "website": "https://first-avenue.com/venue/fine-line/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Turf Club",
+    "city": "Saint Paul",
+    "state": "MN",
+    "market": "Minneapolis",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "https://first-avenue.com/venue/turf-club/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "7th St Entry",
+    "city": "Minneapolis",
+    "state": "MN",
+    "market": "Minneapolis",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://first-avenue.com/venue/7th-st-entry/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Riverside Theater",
+    "city": "Milwaukee",
+    "state": "WI",
+    "market": "Milwaukee",
+    "capacity": 2450,
+    "venue_type": "theatre",
+    "website": "https://www.pabsttheatergroup.com/venues/the-riverside-theater",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Turner Hall Ballroom",
+    "city": "Milwaukee",
+    "state": "WI",
+    "market": "Milwaukee",
+    "capacity": 987,
+    "venue_type": "ballroom",
+    "website": "https://www.pabsttheatergroup.com/venues/turner-hall-ballroom",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Rave / Eagles Club",
+    "city": "Milwaukee",
+    "state": "WI",
+    "market": "Milwaukee",
+    "capacity": 2400,
+    "venue_type": "club",
+    "website": "https://www.therave.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Pabst Theater",
+    "city": "Milwaukee",
+    "state": "WI",
+    "market": "Milwaukee",
+    "capacity": 1339,
+    "venue_type": "theatre",
+    "website": "https://www.pabsttheatergroup.com/venues/pabst-theater",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Miramar Theatre",
+    "city": "Milwaukee",
+    "state": "WI",
+    "market": "Milwaukee",
+    "capacity": 600,
+    "venue_type": "theatre",
+    "website": "https://themiramartheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Vivarium",
+    "city": "Milwaukee",
+    "state": "WI",
+    "market": "Milwaukee",
+    "capacity": 450,
+    "venue_type": "club",
+    "website": "https://www.pabsttheatergroup.com/venues/vivarium",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Shank Hall",
+    "city": "Milwaukee",
+    "state": "WI",
+    "market": "Milwaukee",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://shankhall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Cactus Club",
+    "city": "Milwaukee",
+    "state": "WI",
+    "market": "Milwaukee",
+    "capacity": 200,
+    "venue_type": "club",
+    "website": "https://www.cactusclubmilwaukee.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Agora Theatre",
+    "city": "Cleveland",
+    "state": "OH",
+    "market": "Cleveland",
+    "capacity": 2000,
+    "venue_type": "theatre",
+    "website": "https://www.agoracleveland.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "House of Blues Cleveland",
+    "city": "Cleveland",
+    "state": "OH",
+    "market": "Cleveland",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://www.houseofblues.com/cleveland",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Beachland Ballroom",
+    "city": "Cleveland",
+    "state": "OH",
+    "market": "Cleveland",
+    "capacity": 500,
+    "venue_type": "ballroom",
+    "website": "https://www.beachlandballroom.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Agora Ballroom",
+    "city": "Cleveland",
+    "state": "OH",
+    "market": "Cleveland",
+    "capacity": 500,
+    "venue_type": "ballroom",
+    "website": "https://www.agoracleveland.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Grog Shop",
+    "city": "Cleveland Heights",
+    "state": "OH",
+    "market": "Cleveland",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://www.grogshop.gs",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Foundry Concert Club",
+    "city": "Cleveland",
+    "state": "OH",
+    "market": "Cleveland",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "https://www.foundryconcertclub.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Egyptian Room at Old National Centre",
+    "city": "Indianapolis",
+    "state": "IN",
+    "market": "Indianapolis",
+    "capacity": 1800,
+    "venue_type": "theatre",
+    "website": "https://www.livenation.com/venue/KovZpZAEAkvA/old-national-centre-events",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "HI-FI Annex",
+    "city": "Indianapolis",
+    "state": "IN",
+    "market": "Indianapolis",
+    "capacity": 900,
+    "venue_type": "club",
+    "website": "https://hifiindy.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Deluxe at Old National Centre",
+    "city": "Indianapolis",
+    "state": "IN",
+    "market": "Indianapolis",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "https://www.livenation.com/venue/KovZpZAEAkvA/old-national-centre-events",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "HI-FI Indianapolis",
+    "city": "Indianapolis",
+    "state": "IN",
+    "market": "Indianapolis",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://hifiindy.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Pageant",
+    "city": "St. Louis",
+    "state": "MO",
+    "market": "St. Louis",
+    "capacity": 2300,
+    "venue_type": "theatre",
+    "website": "https://www.thepageant.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Pop's Nightclub",
+    "city": "Sauget",
+    "state": "IL",
+    "market": "St. Louis",
+    "capacity": 1600,
+    "venue_type": "club",
+    "website": "https://www.popsrocks.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Delmar Hall",
+    "city": "St. Louis",
+    "state": "MO",
+    "market": "St. Louis",
+    "capacity": 750,
+    "venue_type": "club",
+    "website": "https://www.thepageant.com/venue-info/delmar-hall/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Blueberry Hill - The Duck Room",
+    "city": "St. Louis",
+    "state": "MO",
+    "market": "St. Louis",
+    "capacity": 340,
+    "venue_type": "club",
+    "website": "https://www.blueberryhill.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Red Flag",
+    "city": "St. Louis",
+    "state": "MO",
+    "market": "St. Louis",
+    "capacity": 750,
+    "venue_type": "club",
+    "website": "https://www.redflagstl.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Truman",
+    "city": "Kansas City",
+    "state": "MO",
+    "market": "Kansas City",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://www.thetrumankc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Midland Theatre",
+    "city": "Kansas City",
+    "state": "MO",
+    "market": "Kansas City",
+    "capacity": 2500,
+    "venue_type": "theatre",
+    "website": "https://www.midlandkc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Knuckleheads",
+    "city": "Kansas City",
+    "state": "MO",
+    "market": "Kansas City",
+    "capacity": 600,
+    "venue_type": "club",
+    "website": "https://www.knuckleheadskc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "RecordBar",
+    "city": "Kansas City",
+    "state": "MO",
+    "market": "Kansas City",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://www.therecordbar.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Granada",
+    "city": "Lawrence",
+    "state": "KS",
+    "market": "Kansas City",
+    "capacity": 1700,
+    "venue_type": "theatre",
+    "website": "https://thegranada.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Bogart's",
+    "city": "Cincinnati",
+    "state": "OH",
+    "market": "Cincinnati",
+    "capacity": 1500,
+    "venue_type": "theatre",
+    "website": "https://www.bogarts.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Riverfront Live",
+    "city": "Cincinnati",
+    "state": "OH",
+    "market": "Cincinnati",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://www.riverfrontlivecincy.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "20th Century Theater",
+    "city": "Cincinnati",
+    "state": "OH",
+    "market": "Cincinnati",
+    "capacity": 500,
+    "venue_type": "theatre",
+    "website": "https://www.the20thcenturytheater.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Woodward Theater",
+    "city": "Cincinnati",
+    "state": "OH",
+    "market": "Cincinnati",
+    "capacity": 600,
+    "venue_type": "theatre",
+    "website": "https://www.woodwardtheater.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Ludlow Garage",
+    "city": "Cincinnati",
+    "state": "OH",
+    "market": "Cincinnati",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "https://www.ludlowgaragecincinnati.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Newport Music Hall",
+    "city": "Columbus",
+    "state": "OH",
+    "market": "Columbus",
+    "capacity": 1700,
+    "venue_type": "theatre",
+    "website": "https://promowestlive.com/our-venues",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "KEMBA Live!",
+    "city": "Columbus",
+    "state": "OH",
+    "market": "Columbus",
+    "capacity": 2200,
+    "venue_type": "club",
+    "website": "https://promowestlive.com/our-venues",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Bluestone",
+    "city": "Columbus",
+    "state": "OH",
+    "market": "Columbus",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.liveatthebluestone.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Skully's Music-Diner",
+    "city": "Columbus",
+    "state": "OH",
+    "market": "Columbus",
+    "capacity": 800,
+    "venue_type": "club",
+    "website": "https://www.skullys.org",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "A&R Music Bar",
+    "city": "Columbus",
+    "state": "OH",
+    "market": "Columbus",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://promowestlive.com/our-venues",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Admiral (Sokol Auditorium)",
+    "city": "Omaha",
+    "state": "NE",
+    "market": "Omaha",
+    "capacity": 1500,
+    "venue_type": "theatre",
+    "website": "https://www.theadmiral.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Slowdown",
+    "city": "Omaha",
+    "state": "NE",
+    "market": "Omaha",
+    "capacity": 700,
+    "venue_type": "club",
+    "website": "https://theslowdown.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Waiting Room Lounge",
+    "city": "Omaha",
+    "state": "NE",
+    "market": "Omaha",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://waitingroomlounge.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Wooly's",
+    "city": "Des Moines",
+    "state": "IA",
+    "market": "Des Moines",
+    "capacity": 683,
+    "venue_type": "club",
+    "website": "https://www.firstfleetconcerts.com/first-fleet-venues/woolys",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Val Air Ballroom",
+    "city": "West Des Moines",
+    "state": "IA",
+    "market": "Des Moines",
+    "capacity": 2500,
+    "venue_type": "ballroom",
+    "website": "https://valairdsm.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "xBk Live",
+    "city": "Des Moines",
+    "state": "IA",
+    "market": "Des Moines",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://xbklive.com",
+    "genre_fit": "hip-hop"
+  }
+]

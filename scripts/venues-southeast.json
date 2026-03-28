@@ -1,0 +1,842 @@
+[
+  {
+    "venue_name": "The Masquerade - Heaven",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 1450,
+    "venue_type": "club",
+    "website": "https://www.masqueradeatlanta.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Masquerade - Hell",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 625,
+    "venue_type": "club",
+    "website": "https://www.masqueradeatlanta.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Masquerade - Purgatory",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://www.masqueradeatlanta.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Buckhead Theatre",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 1400,
+    "venue_type": "theatre",
+    "website": "https://www.thebuckheadtheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Center Stage Theater",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 1050,
+    "venue_type": "theatre",
+    "website": "https://www.centerstage-atlanta.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Loft (Center Stage)",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 650,
+    "venue_type": "club",
+    "website": "https://www.centerstage-atlanta.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Variety Playhouse",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 1100,
+    "venue_type": "theatre",
+    "website": "https://www.variety-playhouse.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Terminal West",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 625,
+    "venue_type": "club",
+    "website": "https://terminalwestatl.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Aisle 5",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 330,
+    "venue_type": "club",
+    "website": "https://aisle5atl.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Cotton Club",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 700,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Vinyl (Center Stage)",
+    "city": "Atlanta",
+    "state": "GA",
+    "market": "Atlanta",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://www.centerstage-atlanta.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Fillmore Miami Beach",
+    "city": "Miami Beach",
+    "state": "FL",
+    "market": "Miami",
+    "capacity": 2200,
+    "venue_type": "theatre",
+    "website": "https://www.fillmore-miami.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Revolution Live",
+    "city": "Fort Lauderdale",
+    "state": "FL",
+    "market": "Miami",
+    "capacity": 1300,
+    "venue_type": "club",
+    "website": "https://www.jointherevolution.net",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "E11EVEN Miami",
+    "city": "Miami",
+    "state": "FL",
+    "market": "Miami",
+    "capacity": 1250,
+    "venue_type": "club",
+    "website": "https://www.11miami.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Ground Miami",
+    "city": "Miami",
+    "state": "FL",
+    "market": "Miami",
+    "capacity": 555,
+    "venue_type": "club",
+    "website": "https://www.thegroundmiami.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Club Space",
+    "city": "Miami",
+    "state": "FL",
+    "market": "Miami",
+    "capacity": 2000,
+    "venue_type": "club",
+    "website": "https://www.clubspace.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Gramps",
+    "city": "Miami",
+    "state": "FL",
+    "market": "Miami",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Hangar at Regatta Harbour",
+    "city": "Miami",
+    "state": "FL",
+    "market": "Miami",
+    "capacity": 1500,
+    "venue_type": "club",
+    "website": "https://www.thehangar305.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Oasis Wynwood",
+    "city": "Miami",
+    "state": "FL",
+    "market": "Miami",
+    "capacity": 1500,
+    "venue_type": "club",
+    "website": "https://www.oasiswynwood.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "North Beach Bandshell",
+    "city": "Miami Beach",
+    "state": "FL",
+    "market": "Miami",
+    "capacity": 1350,
+    "venue_type": "theatre",
+    "website": "https://miamibeachbandshell.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Marathon Music Works",
+    "city": "Nashville",
+    "state": "TN",
+    "market": "Nashville",
+    "capacity": 1500,
+    "venue_type": "club",
+    "website": "https://www.marathonmusicworks.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Brooklyn Bowl Nashville",
+    "city": "Nashville",
+    "state": "TN",
+    "market": "Nashville",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://www.brooklynbowl.com/nashville",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Cannery Hall - Mainstage",
+    "city": "Nashville",
+    "state": "TN",
+    "market": "Nashville",
+    "capacity": 1275,
+    "venue_type": "ballroom",
+    "website": "https://canneryhall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Cannery Hall - The Mil",
+    "city": "Nashville",
+    "state": "TN",
+    "market": "Nashville",
+    "capacity": 550,
+    "venue_type": "club",
+    "website": "https://canneryhall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Woolworth Theatre",
+    "city": "Nashville",
+    "state": "TN",
+    "market": "Nashville",
+    "capacity": 750,
+    "venue_type": "theatre",
+    "website": "https://www.woolworththeatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Basement East",
+    "city": "Nashville",
+    "state": "TN",
+    "market": "Nashville",
+    "capacity": 575,
+    "venue_type": "club",
+    "website": "https://www.thebasementnashville.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Exit/In",
+    "city": "Nashville",
+    "state": "TN",
+    "market": "Nashville",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The High Watt",
+    "city": "Nashville",
+    "state": "TN",
+    "market": "Nashville",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://canneryhall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "3rd & Lindsley",
+    "city": "Nashville",
+    "state": "TN",
+    "market": "Nashville",
+    "capacity": 600,
+    "venue_type": "club",
+    "website": "https://www.3rdandlindsley.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Minglewood Hall",
+    "city": "Memphis",
+    "state": "TN",
+    "market": "Memphis",
+    "capacity": 1800,
+    "venue_type": "ballroom",
+    "website": "https://minglewoodhallmemphis.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "1884 Lounge at Minglewood Hall",
+    "city": "Memphis",
+    "state": "TN",
+    "market": "Memphis",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://minglewoodhallmemphis.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "New Daisy Theatre",
+    "city": "Memphis",
+    "state": "TN",
+    "market": "Memphis",
+    "capacity": 1100,
+    "venue_type": "theatre",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Cannon Center for the Performing Arts",
+    "city": "Memphis",
+    "state": "TN",
+    "market": "Memphis",
+    "capacity": 2072,
+    "venue_type": "theatre",
+    "website": "https://www.thecannoncenter.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Graceland Soundstage",
+    "city": "Memphis",
+    "state": "TN",
+    "market": "Memphis",
+    "capacity": 2300,
+    "venue_type": "ballroom",
+    "website": "https://www.gracelandlive.com/gracelandsoundstage",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Hi-Tone Cafe",
+    "city": "Memphis",
+    "state": "TN",
+    "market": "Memphis",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://hitonecafe.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Growlers",
+    "city": "Memphis",
+    "state": "TN",
+    "market": "Memphis",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "https://901growlers.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "House of Blues New Orleans",
+    "city": "New Orleans",
+    "state": "LA",
+    "market": "New Orleans",
+    "capacity": 1800,
+    "venue_type": "club",
+    "website": "https://www.houseofblues.com/neworleans",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Joy Theater",
+    "city": "New Orleans",
+    "state": "LA",
+    "market": "New Orleans",
+    "capacity": 1200,
+    "venue_type": "theatre",
+    "website": "https://thejoytheater.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Howlin' Wolf",
+    "city": "New Orleans",
+    "state": "LA",
+    "market": "New Orleans",
+    "capacity": 1200,
+    "venue_type": "club",
+    "website": "https://www.thehowlinwolf.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Den at Howlin' Wolf",
+    "city": "New Orleans",
+    "state": "LA",
+    "market": "New Orleans",
+    "capacity": 120,
+    "venue_type": "club",
+    "website": "https://www.thehowlinwolf.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Republic NOLA",
+    "city": "New Orleans",
+    "state": "LA",
+    "market": "New Orleans",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://republicnola.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Tipitina's",
+    "city": "New Orleans",
+    "state": "LA",
+    "market": "New Orleans",
+    "capacity": 800,
+    "venue_type": "club",
+    "website": "https://tipitinas.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Civic Theatre",
+    "city": "New Orleans",
+    "state": "LA",
+    "market": "New Orleans",
+    "capacity": 1200,
+    "venue_type": "theatre",
+    "website": "https://civicnola.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Blue Nile",
+    "city": "New Orleans",
+    "state": "LA",
+    "market": "New Orleans",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://www.bluenilelive.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Fillmore Charlotte",
+    "city": "Charlotte",
+    "state": "NC",
+    "market": "Charlotte",
+    "capacity": 2000,
+    "venue_type": "theatre",
+    "website": "https://www.fillmorenc.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Neighborhood Theatre",
+    "city": "Charlotte",
+    "state": "NC",
+    "market": "Charlotte",
+    "capacity": 956,
+    "venue_type": "theatre",
+    "website": "https://neighborhoodtheatre.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Underground",
+    "city": "Charlotte",
+    "state": "NC",
+    "market": "Charlotte",
+    "capacity": 750,
+    "venue_type": "club",
+    "website": "https://avidxchangemusicfactory.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Amos' Southend",
+    "city": "Charlotte",
+    "state": "NC",
+    "market": "Charlotte",
+    "capacity": 700,
+    "venue_type": "club",
+    "website": "https://amossouthend.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Snug Harbor",
+    "city": "Charlotte",
+    "state": "NC",
+    "market": "Charlotte",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Decca Live",
+    "city": "Jacksonville",
+    "state": "FL",
+    "market": "Jacksonville",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Florida Theatre",
+    "city": "Jacksonville",
+    "state": "FL",
+    "market": "Jacksonville",
+    "capacity": 1900,
+    "venue_type": "theatre",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Marathon Live",
+    "city": "Jacksonville",
+    "state": "FL",
+    "market": "Jacksonville",
+    "capacity": 2000,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Underbelly",
+    "city": "Jacksonville",
+    "state": "FL",
+    "market": "Jacksonville",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "1904 Music Hall",
+    "city": "Jacksonville",
+    "state": "FL",
+    "market": "Jacksonville",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The RITZ Ybor",
+    "city": "Tampa",
+    "state": "FL",
+    "market": "Tampa",
+    "capacity": 1114,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Orpheum",
+    "city": "Tampa",
+    "state": "FL",
+    "market": "Tampa",
+    "capacity": 720,
+    "venue_type": "club",
+    "website": "https://www.theorpheum.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Hard Rock Event Center",
+    "city": "Tampa",
+    "state": "FL",
+    "market": "Tampa",
+    "capacity": 1500,
+    "venue_type": "ballroom",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Cuban Club",
+    "city": "Tampa",
+    "state": "FL",
+    "market": "Tampa",
+    "capacity": 450,
+    "venue_type": "theatre",
+    "website": "https://cubanclubybor.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Crowbar",
+    "city": "Tampa",
+    "state": "FL",
+    "market": "Tampa",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://www.crowbarybor.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Palladium",
+    "city": "St. Petersburg",
+    "state": "FL",
+    "market": "Tampa",
+    "capacity": 850,
+    "venue_type": "theatre",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Beacham",
+    "city": "Orlando",
+    "state": "FL",
+    "market": "Orlando",
+    "capacity": 1250,
+    "venue_type": "theatre",
+    "website": "https://www.thebeacham.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Plaza Live",
+    "city": "Orlando",
+    "state": "FL",
+    "market": "Orlando",
+    "capacity": 1250,
+    "venue_type": "theatre",
+    "website": "https://www.plazaliveorlando.org",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Social",
+    "city": "Orlando",
+    "state": "FL",
+    "market": "Orlando",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://www.thesocial.org",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Soundbar Orlando",
+    "city": "Orlando",
+    "state": "FL",
+    "market": "Orlando",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Vanguard",
+    "city": "Orlando",
+    "state": "FL",
+    "market": "Orlando",
+    "capacity": 800,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Ritz",
+    "city": "Raleigh",
+    "state": "NC",
+    "market": "Raleigh",
+    "capacity": 1400,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Lincoln Theatre",
+    "city": "Raleigh",
+    "state": "NC",
+    "market": "Raleigh",
+    "capacity": 750,
+    "venue_type": "theatre",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Pour House Music Hall",
+    "city": "Raleigh",
+    "state": "NC",
+    "market": "Raleigh",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Tin Roof Raleigh",
+    "city": "Raleigh",
+    "state": "NC",
+    "market": "Raleigh",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The National",
+    "city": "Richmond",
+    "state": "VA",
+    "market": "Richmond",
+    "capacity": 1500,
+    "venue_type": "theatre",
+    "website": "https://www.thenationalva.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Canal Club",
+    "city": "Richmond",
+    "state": "VA",
+    "market": "Richmond",
+    "capacity": 720,
+    "venue_type": "club",
+    "website": "https://thecanalclub.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Broadberry",
+    "city": "Richmond",
+    "state": "VA",
+    "market": "Richmond",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Ember Music Hall",
+    "city": "Richmond",
+    "state": "VA",
+    "market": "Richmond",
+    "capacity": 450,
+    "venue_type": "club",
+    "website": "https://embermusichall.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Carpenter Theatre",
+    "city": "Richmond",
+    "state": "VA",
+    "market": "Richmond",
+    "capacity": 1800,
+    "venue_type": "theatre",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Bourbon Hall",
+    "city": "Louisville",
+    "state": "KY",
+    "market": "Louisville",
+    "capacity": 2500,
+    "venue_type": "ballroom",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Mercury Ballroom",
+    "city": "Louisville",
+    "state": "KY",
+    "market": "Louisville",
+    "capacity": 900,
+    "venue_type": "ballroom",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Headliners Music Hall",
+    "city": "Louisville",
+    "state": "KY",
+    "market": "Louisville",
+    "capacity": 700,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Brown Theatre",
+    "city": "Louisville",
+    "state": "KY",
+    "market": "Louisville",
+    "capacity": 1400,
+    "venue_type": "theatre",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Zanzabar",
+    "city": "Louisville",
+    "state": "KY",
+    "market": "Louisville",
+    "capacity": 200,
+    "venue_type": "club",
+    "website": "",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Iron City",
+    "city": "Birmingham",
+    "state": "AL",
+    "market": "Birmingham",
+    "capacity": 1300,
+    "venue_type": "club",
+    "website": "https://ironcitybham.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Saturn",
+    "city": "Birmingham",
+    "state": "AL",
+    "market": "Birmingham",
+    "capacity": 525,
+    "venue_type": "club",
+    "website": "https://saturnbirmingham.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "WorkPlay Soundstage",
+    "city": "Birmingham",
+    "state": "AL",
+    "market": "Birmingham",
+    "capacity": 800,
+    "venue_type": "club",
+    "website": "https://workplay.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "WorkPlay Theatre",
+    "city": "Birmingham",
+    "state": "AL",
+    "market": "Birmingham",
+    "capacity": 500,
+    "venue_type": "theatre",
+    "website": "https://workplay.com",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Woodlawn Theatre",
+    "city": "Birmingham",
+    "state": "AL",
+    "market": "Birmingham",
+    "capacity": 250,
+    "venue_type": "theatre",
+    "website": "https://www.woodlawntheatrebham.com",
+    "genre_fit": "hip-hop"
+  }
+]

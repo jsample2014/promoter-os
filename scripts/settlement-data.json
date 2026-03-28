@@ -1,0 +1,300 @@
+{
+  "settlement_sheets": [
+    {
+      "event_name": "Box Fest (Brooklyn Monarch)",
+      "document_type": "offer_sheet",
+      "venue_name": "Brooklyn Monarch",
+      "venue_address": "23 Meadow St, Brooklyn, NY 11206",
+      "venue_city": "Brooklyn",
+      "venue_state": "NY",
+      "venue_capacity": 722,
+      "artist_name": "Box Boys (Box Fest)",
+      "promoter": "Yiwei Meng / Minty Boi Presents",
+      "offer_date": "2022-08-26",
+      "event_date": "Mutually Agreeable (TBD)",
+      "ages": "18+",
+      "deal_type": "90% after first $750",
+      "artist_fee_guarantee": null,
+      "ticket_tiers": [
+        {
+          "tier": "Early Bird",
+          "tickets": 13,
+          "price": 60.00,
+          "gross": 780.00
+        },
+        {
+          "tier": "Tier 1",
+          "tickets": 701,
+          "price": 70.00,
+          "gross": 49070.00
+        },
+        {
+          "tier": "Tier 2 & DOS",
+          "tickets": 8,
+          "price": 80.00,
+          "gross": 640.00
+        }
+      ],
+      "tickets_sold": 722,
+      "gross_potential": 50490.00,
+      "total_expenses": null,
+      "net_profit": null,
+      "additional_costs": {
+        "kitchen_guarantee_difference": 1255.00,
+        "broken_mic_expense": 500.00,
+        "extra_security_10_guards": 1500.00,
+        "meet_and_greet_flat_charge": 300.00
+      },
+      "merchandise": "100% to artist",
+      "comp_tickets": "20 to headliner, 15 to supports",
+      "notes": "This is an offer sheet, not a final settlement. 50 tickets might be added at sell out. Deposit is 10% guarantee a week prior to show."
+    },
+    {
+      "event_name": "Glokk40spaz at Avondale Music Hall",
+      "document_type": "settlement_sheet",
+      "venue_name": "Avondale Music Hall",
+      "venue_city": "Chicago",
+      "venue_state": "IL",
+      "venue_capacity": null,
+      "artist_name": "Glokk40spaz",
+      "promoter": "SPKRBX / Box Boys (co-promoted)",
+      "event_date": "2025-01-18",
+      "deal_type": "Co-promotion (33% partner share after expenses)",
+      "artist_fee_guarantee": 15000.00,
+      "artist_fee_breakdown": {
+        "spkrbx_payment": 13500.00,
+        "box_boys_payment": 1500.00
+      },
+      "ticket_tiers": [
+        {
+          "tier": "Tier 1",
+          "tickets": 100,
+          "price": 45.00,
+          "gross": 4500.00
+        },
+        {
+          "tier": "Tier 2",
+          "tickets": 515,
+          "price": 35.00,
+          "gross": 18025.00
+        },
+        {
+          "tier": "Tier 3",
+          "tickets": 79,
+          "price": 40.00,
+          "gross": 3160.00
+        }
+      ],
+      "tickets_sold": 694,
+      "gross_revenue": 26280.00,
+      "online_ticket_sales": 25685.00,
+      "other_income": {
+        "venue_insurance_rebate": 595.00
+      },
+      "expenses": {
+        "artist": 15000.00,
+        "advertising_marketing": 395.00,
+        "production_cdjs_wireless_mics": 400.00,
+        "catering_hospo": 322.48,
+        "venue_staffing_runner": 250.00,
+        "ticketing_insurance": 595.00,
+        "venue_rental": 3500.00
+      },
+      "total_expenses": 20462.48,
+      "net_profit": 5817.52,
+      "partner_share_pct": 0.33,
+      "due_to_box_boys": 3439.17,
+      "due_to_lyrical_lemonade": 1939.17,
+      "balance_for_spkrbx": 1939.17,
+      "notes": "Co-promoted event between SPKRBX, Box Boys, and Lyrical Lemonade. Box Boys received $1,500 artist fee plus 33% partner share ($1,939.17) = $3,439.17 total."
+    },
+    {
+      "event_name": "Lucki - Gemini R (Summer Smash Pre-Show)",
+      "document_type": "settlement_sheet",
+      "venue_name": "Summer Smash (Festival Pre-Show)",
+      "venue_city": null,
+      "venue_state": "IL",
+      "venue_capacity": null,
+      "artist_name": "Lucki",
+      "promoter": "Box Boys",
+      "event_date": null,
+      "deal_type": "Guarantee",
+      "artist_fee_guarantee": 35000.00,
+      "support_acts": [
+        {
+          "name": "Lazer Dim",
+          "fee": 3000.00,
+          "date_note": "Wire 6/20"
+        }
+      ],
+      "total_artist_budget": 38000.00,
+      "ticket_tiers": [
+        {
+          "tier": "General Admission",
+          "tickets": 1150,
+          "price": 38.50,
+          "gross": 44275.00
+        }
+      ],
+      "tickets_sold": 1150,
+      "gross_revenue": 47150.00,
+      "online_ticket_sales": 44275.00,
+      "other_income": {
+        "venue_bonus": 2875.00
+      },
+      "expenses": {
+        "artist_lucki": 35000.00,
+        "artist_lazer_dim": 3000.00,
+        "advertising_venue": 150.00,
+        "production_led_wall": 3000.00,
+        "production_backline": 706.32,
+        "production_barricade": 164.72,
+        "catering": 366.59,
+        "venue_rental": 6281.11
+      },
+      "total_expenses": 48668.74,
+      "net_profit": -1518.74,
+      "notes": "Event lost $1,518.74. Total production costs were $3,871.04. Venue rental was $6,281.11."
+    },
+    {
+      "event_name": "Box Boys Fest at The Fonda Theatre",
+      "document_type": "artist_settlement",
+      "venue_name": "The Fonda Theatre",
+      "venue_city": "Los Angeles",
+      "venue_state": "CA",
+      "venue_capacity": 1150,
+      "artist_name": "Box Boys Fest",
+      "promoter": "AEG (Fonda Theatre)",
+      "prepared_by": "Roxanne Majich",
+      "prepared_on": "2023-07-10",
+      "event_date": "2023-07-06",
+      "deal_type": "Guarantee vs 100% of net",
+      "artist_fee_guarantee": 0.00,
+      "artist_overage": 55546.73,
+      "artist_earnings": 55546.73,
+      "origination_fee": -2000.00,
+      "total_due_artist": 53546.73,
+      "box_office": {
+        "ga_floor": {
+          "capacity": 850,
+          "sold": 842,
+          "deadwood": 8,
+          "price": 68.00,
+          "gross": 57256.00,
+          "facility_fee": 3.00,
+          "net_price": 65.00,
+          "net_gross": 54730.00
+        },
+        "ga_balcony": {
+          "capacity": 300,
+          "sold": 253,
+          "deadwood": 47,
+          "price": 68.00,
+          "gross": 17204.00,
+          "facility_fee": 3.00,
+          "net_price": 65.00,
+          "net_gross": 16445.00
+        }
+      },
+      "tickets_sold": 1095,
+      "gross_revenue": 74460.00,
+      "facility_fee_total": -3285.00,
+      "net_gross": 71175.00,
+      "fixed_costs": {
+        "marketing": 2050.00,
+        "catering": 900.00,
+        "parking": 500.00,
+        "rent": 8500.00,
+        "box_office_will_call": 315.00,
+        "security": 600.00,
+        "stagehands": 537.51,
+        "runners": 107.63
+      },
+      "total_fixed_costs": 13510.14,
+      "variable_costs": {
+        "ascap": 391.46,
+        "bmi": 391.46,
+        "gmr": 117.44,
+        "sesac": 22.78,
+        "show_insurance": 1095.00,
+        "ticket_commission": 100.00
+      },
+      "total_variable_costs": 2118.14,
+      "total_expenses": 15628.27,
+      "net_show_receipts": 55546.73,
+      "promoter_earnings": 0.00,
+      "net_profit_to_artist": 53546.73,
+      "attendance": {
+        "drop_count": 1095,
+        "drop_pct": "100%"
+      },
+      "notes": "AEG-operated settlement. Artist (Box Boys Fest) received 100% of net after show expenses. Origination fee of $2,000 deducted. No guarantee — pure percentage deal. 1,095 of 1,150 capacity sold (95.2%)."
+    },
+    {
+      "event_name": "Box Boys at Irving Plaza - Homixide Gang",
+      "document_type": "settlement_sheet",
+      "venue_name": "Irving Plaza",
+      "venue_city": "New York",
+      "venue_state": "NY",
+      "venue_capacity": 1223,
+      "artist_name": "Homixide Gang",
+      "promoter": "Live Nation / Box Boys",
+      "event_date": "2023-11-11",
+      "deal_type": "Guarantee",
+      "artist_fee_guarantee": 27500.00,
+      "ticket_summary": {
+        "gross_capacity": 1223,
+        "comps": 110,
+        "unsold": 82,
+        "tickets_sold": 1031,
+        "drop_count": 1020
+      },
+      "ticket_tiers": [
+        {"tier": "01/ADULT", "price": 53.00, "sold": 245, "gross": 12985.00},
+        {"tier": "02/ADULT", "price": 63.00, "sold": 45, "gross": 2835.00},
+        {"tier": "02/ADULT DYN001", "price": 33.00, "sold": 354, "gross": 11682.00},
+        {"tier": "02/B-TYPE BOGO2F", "price": 30.50, "sold": 88, "gross": 2684.00},
+        {"tier": "02/L-TYPE DYN001", "price": 43.00, "sold": 13, "gross": 559.00},
+        {"tier": "03/ADULT", "price": 73.00, "sold": 2, "gross": 146.00},
+        {"tier": "03/ADULT DYN001", "price": 33.00, "sold": 76, "gross": 2508.00},
+        {"tier": "03/B-TYPE BOGO2F", "price": 35.50, "sold": 2, "gross": 71.00},
+        {"tier": "03/L-TYPE DYN001", "price": 43.00, "sold": 120, "gross": 5160.00},
+        {"tier": "06/ADULT", "price": 87.50, "sold": 18, "gross": 1575.00},
+        {"tier": "06/ADULT DYN001", "price": 58.00, "sold": 37, "gross": 2146.00},
+        {"tier": "07/V-TYPE PLATINUM", "price": 87.50, "sold": 4, "gross": 350.00},
+        {"tier": "09/V-TYPE PLATINUM", "price": 87.50, "sold": 7, "gross": 612.50},
+        {"tier": "11/ADULT", "price": 87.50, "sold": 8, "gross": 700.00},
+        {"tier": "11/L-TYPE DYN001", "price": 58.00, "sold": 12, "gross": 696.00}
+      ],
+      "tickets_sold": 1031,
+      "gross_revenue": 44709.50,
+      "platinum_lift": 118.12,
+      "net_gross": 44827.63,
+      "expenses": {
+        "house_costs": 12500.00,
+        "support_sid_shyne": 5000.00
+      },
+      "total_expenses": 17500.00,
+      "net_show_receipts": 27327.63,
+      "artist_earnings": 27500.00,
+      "promoter_profit_loss": -172.37,
+      "deductions": {
+        "deposit": 2750.00,
+        "damaged_tv_rf_mics": 3200.00
+      },
+      "total_deductions": 5950.00,
+      "total_due_artist": 21550.00,
+      "notes": "Live Nation operated show. Promoter lost $172.37. Artist guarantee of $27,500 exceeded net receipts. $3,200 deducted for damaged TV/RF mics. $2,750 deposit previously paid. Support act Sid Shyne paid $5,000."
+    }
+  ],
+  "summary": {
+    "total_events": 5,
+    "total_gross_revenue": 243089.50,
+    "total_tickets_sold": 4692,
+    "combined_net_profit": -8420.32,
+    "events_profitable": 2,
+    "events_at_loss": 2,
+    "events_offer_only": 1,
+    "notes": "Combined net calculated from 4 settled events (excludes Brooklyn Monarch offer). Glokk40spaz ($5,817.52 profit), Box Boys Fest Fonda ($53,546.73 to artist), Lucki Summer Smash (-$1,518.74 loss), Homixide Gang Irving Plaza (-$172.37 promoter loss). Profitability varies by perspective (promoter vs artist)."
+  }
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "venue_name": "Warehouse Live - Ballroom",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 1500,
+    "venue_type": "ballroom",
+    "website": "https://warehouselivemidtown.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Warehouse Live - Studio",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://warehouselivemidtown.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "White Oak Music Hall - Downstairs",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.whiteoakmusichall.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "White Oak Music Hall - Upstairs",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 200,
+    "venue_type": "club",
+    "website": "https://www.whiteoakmusichall.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "House of Blues Houston - Music Hall",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 1800,
+    "venue_type": "theatre",
+    "website": "https://www.houseofblues.com/houston",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "House of Blues Houston - Bronze Peacock",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "https://www.houseofblues.com/houston",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Heights Theater",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 500,
+    "venue_type": "theatre",
+    "website": "https://theheightstheater.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Stereo Live Houston",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 1500,
+    "venue_type": "club",
+    "website": "https://stereolive.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Numbers Nightclub",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 850,
+    "venue_type": "club",
+    "website": "https://numbersnightclub.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Scout Bar",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "https://scoutbar.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Secret Group",
+    "city": "Houston",
+    "state": "TX",
+    "market": "Houston",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "https://thesecretgrouphtx.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Trees",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 700,
+    "venue_type": "club",
+    "website": "https://treesdallas.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Granada Theater",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 1100,
+    "venue_type": "theatre",
+    "website": "https://www.granadatheater.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Kessler Theater",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 500,
+    "venue_type": "theatre",
+    "website": "https://thekessler.org/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Club Dada",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://dadadallas.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Echo Lounge & Music Hall",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.theechodallas.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "House of Blues Dallas - Music Hall",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 1750,
+    "venue_type": "theatre",
+    "website": "https://www.houseofblues.com/dallas",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "House of Blues Dallas - Cambridge Room",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://www.houseofblues.com/dallas",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Longhorn Ballroom",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 2000,
+    "venue_type": "ballroom",
+    "website": "https://www.longhornballroom.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "South Side Ballroom",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 2500,
+    "venue_type": "ballroom",
+    "website": "https://southsideballroomdallas.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Majestic Theatre",
+    "city": "Dallas",
+    "state": "TX",
+    "market": "Dallas",
+    "capacity": 1700,
+    "venue_type": "theatre",
+    "website": "https://www.majestic.dallasculture.org/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Emo's Austin",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 1700,
+    "venue_type": "club",
+    "website": "https://www.emosaustin.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Empire Control Room - Garage",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 1050,
+    "venue_type": "club",
+    "website": "https://empireatx.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Empire Control Room - Indoor",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 350,
+    "venue_type": "club",
+    "website": "https://empireatx.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Come and Take It Live",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 750,
+    "venue_type": "club",
+    "website": "https://www.comeandtakeitlive.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Mohawk - Outdoor",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 900,
+    "venue_type": "club",
+    "website": "https://mohawkaustin.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Stubb's Waller Creek Amphitheater",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 2100,
+    "venue_type": "theatre",
+    "website": "https://stubbsaustin.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Antone's Nightclub",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://antonesnightclub.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Vulcan Gas Company",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 658,
+    "venue_type": "club",
+    "website": "https://www.vulcanatx.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "ACL Live at 3TEN",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 350,
+    "venue_type": "theatre",
+    "website": "https://www.acllive.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Far Out Lounge & Stage",
+    "city": "Austin",
+    "state": "TX",
+    "market": "Austin",
+    "capacity": 2000,
+    "venue_type": "club",
+    "website": "https://www.thefaroutaustin.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Paper Tiger",
+    "city": "San Antonio",
+    "state": "TX",
+    "market": "San Antonio",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.papertigersa.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Rock Box",
+    "city": "San Antonio",
+    "state": "TX",
+    "market": "San Antonio",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.therockboxsa.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Vibes Event Center",
+    "city": "San Antonio",
+    "state": "TX",
+    "market": "San Antonio",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "https://www.therockboxsa.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Aztec Theatre",
+    "city": "San Antonio",
+    "state": "TX",
+    "market": "San Antonio",
+    "capacity": 1500,
+    "venue_type": "theatre",
+    "website": "https://www.theaztectheatre.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Sam's Burger Joint",
+    "city": "San Antonio",
+    "state": "TX",
+    "market": "San Antonio",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "https://www.samsburgerjoint.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Fitzgerald's Bar & Live Music Venue",
+    "city": "San Antonio",
+    "state": "TX",
+    "market": "San Antonio",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://fitzrockssa.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Tannahill's Tavern & Music Hall",
+    "city": "Fort Worth",
+    "state": "TX",
+    "market": "Fort Worth",
+    "capacity": 1000,
+    "venue_type": "club",
+    "website": "https://www.tannahills.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Tulips FTW",
+    "city": "Fort Worth",
+    "state": "TX",
+    "market": "Fort Worth",
+    "capacity": 600,
+    "venue_type": "club",
+    "website": "https://tulipsftw.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Ridglea Theater",
+    "city": "Fort Worth",
+    "state": "TX",
+    "market": "Fort Worth",
+    "capacity": 1200,
+    "venue_type": "theatre",
+    "website": "https://theridglea.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Ridglea Room",
+    "city": "Fort Worth",
+    "state": "TX",
+    "market": "Fort Worth",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://theridglea.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Lola's Saloon",
+    "city": "Fort Worth",
+    "state": "TX",
+    "market": "Fort Worth",
+    "capacity": 200,
+    "venue_type": "club",
+    "website": "https://www.lolassaloon.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Diamond Ballroom",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "market": "Oklahoma City",
+    "capacity": 1000,
+    "venue_type": "ballroom",
+    "website": "https://diamondballroom.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Tower Theatre",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "market": "Oklahoma City",
+    "capacity": 1000,
+    "venue_type": "theatre",
+    "website": "https://towertheatreokc.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Beer City Music Hall",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "market": "Oklahoma City",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "https://beercitymusichall.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Jones Assembly",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "market": "Oklahoma City",
+    "capacity": 1600,
+    "venue_type": "club",
+    "website": "https://www.thejonesassembly.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "89th Street Collective",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "market": "Oklahoma City",
+    "capacity": 300,
+    "venue_type": "club",
+    "website": "https://www.89thstreetokc.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Cain's Ballroom",
+    "city": "Tulsa",
+    "state": "OK",
+    "market": "Tulsa",
+    "capacity": 1800,
+    "venue_type": "ballroom",
+    "website": "https://www.cainsballroom.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Vanguard",
+    "city": "Tulsa",
+    "state": "OK",
+    "market": "Tulsa",
+    "capacity": 500,
+    "venue_type": "club",
+    "website": "https://www.thevanguardtulsa.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Fur Shop",
+    "city": "Tulsa",
+    "state": "OK",
+    "market": "Tulsa",
+    "capacity": 250,
+    "venue_type": "club",
+    "website": "https://www.thefurshoptulsa.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Soundpony Lounge",
+    "city": "Tulsa",
+    "state": "OK",
+    "market": "Tulsa",
+    "capacity": 200,
+    "venue_type": "club",
+    "website": "https://www.soundpony.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Revolution Music Room (Rev Room)",
+    "city": "Little Rock",
+    "state": "AR",
+    "market": "Little Rock",
+    "capacity": 550,
+    "venue_type": "club",
+    "website": "https://www.revroom.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "The Hall",
+    "city": "Little Rock",
+    "state": "AR",
+    "market": "Little Rock",
+    "capacity": 1300,
+    "venue_type": "ballroom",
+    "website": "https://littlerockhall.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Stickyz Rock 'N' Roll Chicken Shack",
+    "city": "Little Rock",
+    "state": "AR",
+    "market": "Little Rock",
+    "capacity": 400,
+    "venue_type": "club",
+    "website": "https://stickyz.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "White Water Tavern",
+    "city": "Little Rock",
+    "state": "AR",
+    "market": "Little Rock",
+    "capacity": 150,
+    "venue_type": "club",
+    "website": "https://www.whitewatertavern.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Lowbrow Palace - Indoor",
+    "city": "El Paso",
+    "state": "TX",
+    "market": "El Paso",
+    "capacity": 450,
+    "venue_type": "club",
+    "website": "https://lowbrowpalace.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Lowbrow Palace - Outdoor",
+    "city": "El Paso",
+    "state": "TX",
+    "market": "El Paso",
+    "capacity": 1500,
+    "venue_type": "club",
+    "website": "https://lowbrowpalace.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Plaza Theatre Performing Arts Center",
+    "city": "El Paso",
+    "state": "TX",
+    "market": "El Paso",
+    "capacity": 2050,
+    "venue_type": "theatre",
+    "website": "https://www.plazapac.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "RockHouse Bar & Grill",
+    "city": "El Paso",
+    "state": "TX",
+    "market": "El Paso",
+    "capacity": 389,
+    "venue_type": "club",
+    "website": "https://therockhouseeptx.com/",
+    "genre_fit": "hip-hop"
+  },
+  {
+    "venue_name": "Abraham Chavez Theatre",
+    "city": "El Paso",
+    "state": "TX",
+    "market": "El Paso",
+    "capacity": 2500,
+    "venue_type": "theatre",
+    "website": "https://elpasolive.com/venues/abraham-chavez-theatre",
+    "genre_fit": "hip-hop"
+  }
+]
